@@ -41,3 +41,9 @@ git clone https://github.com/gs18050/MAGNet.git
 3. Set5: https://people.rennes.inria.fr/Aline.Roumy/results/SR_BMVC12.html
 
 4. Set14: https://github.com/jbhuang0604/SelfExSR
+
+
+## Project Context
+
+This project was developed as the final project for **Introduction to Artificial Intelligence (Fall 2024)** at **KAIST**, in collaboration with **Im Sungjae**, **Park Junho**, et al.
+
